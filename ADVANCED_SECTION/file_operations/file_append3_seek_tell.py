@@ -1,0 +1,6 @@
+f=open('file_append3.txt','a+')
+print(f.tell())
+f.write("python")
+print(f.tell())
+f.seek(0)
+print(f.read())

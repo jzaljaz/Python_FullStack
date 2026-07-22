@@ -1,0 +1,122 @@
+1. STUDENTS TABLE
+
+CREATE TABLE students (studentid INT PRIMARY KEY, name VARCHAR(100), age INT, gender VARCHAR(10), course VARCHAR(100), marks INT, city VARCHAR(100));
+
+-- Display all records
+SELECT * FROM students;
+
+-- Display name, course, and marks
+SELECT name, course, marks FROM students;
+
+-- Students scoring more than 80
+SELECT name, marks
+FROM students
+WHERE marks > 80;
+
+-- Students enrolled in Computer Science
+SELECT *
+FROM students
+WHERE course = 'Computer Science';
+
+-- Students aged between 18 and 22
+SELECT name, age, city
+FROM students
+WHERE age BETWEEN 18 AND 22;
+
+-- Students from Kochi sorted by marks descending
+SELECT name, marks, course
+FROM students
+WHERE city = 'Kochi'
+ORDER BY marks DESC;
+
+-- Count students in each city
+SELECT city, COUNT(*) AS total_students
+FROM students
+GROUP BY city;
+
+-- Average marks in each course
+SELECT course, AVG(marks) AS average_marks
+FROM students
+GROUP BY course;
+
+-- Student(s) with highest marks
+SELECT *
+FROM students
+WHERE marks = (SELECT MAX(marks) FROM students);
+
+
+#select * from students order by marks desc limit 1
+
+-- Insert a new record
+INSERT INTO students
+VALUES (101, 'Rahul', 20, 'Male', 'Computer Science', 85, 'Kochi');
+
+#####NOTEEEEEEEE
+set sql_safe_updates=0
+-- Add 5 bonus marks to students scoring below 50
+UPDATE students
+SET marks = marks + 5
+WHERE marks < 50;
+
+-- Delete students with marks less than 35
+DELETE FROM students
+WHERE marks < 35;
+
+
+
+-- 2. DEPARTMENTS & EMPLOYEES TABLES
+
+
+CREATE TABLE departments (
+    id INT PRIMARY KEY,
+    departmentname VARCHAR(100)
+);
+
+CREATE TABLE employees ( id INT PRIMARY KEY,employeename VARCHAR(100),age INT,salary DECIMAL(10,2),joiningyear INT,departmentid INT,city VARCHAR(100),FOREIGN KEY (departmentid) REFERENCES departments(id));
+
+-- Retrieve all departments
+SELECT * FROM departments;
+
+-- Retrieve employee name, age, and salary
+SELECT employeename, age, salary
+FROM employees;
+
+-- Employees earning more than 50000
+SELECT employeename, salary
+FROM employees
+WHERE salary > 50000;
+
+-- Employees whose name contains 'John'
+SELECT employeename, age, city
+FROM employees
+WHERE employeename LIKE '%John%';
+
+-- Employees who joined before 2020 and salary > 60000
+SELECT employeename, salary, joiningyear
+FROM employees
+WHERE joiningyear < 2020
+AND salary > 60000;
+
+-- Employees who joined after 2018 sorted by joining year
+SELECT employeename, city, joiningyear
+FROM employees
+WHERE joiningyear > 2018
+ORDER BY joiningyear ASC;
+
+-- Number of employees in each city
+SELECT city, COUNT(*) AS employee_count
+FROM employees
+GROUP BY city;
+
+-- Employees grouped by joining year and city
+SELECT joiningyear, city, COUNT(*) AS employee_count
+FROM employees
+GROUP BY joiningyear, city
+ORDER BY joiningyear;
+
+-- Cities with average salary greater than 45000
+SELECT city, AVG(salary) AS average_salary
+FROM employees
+GROUP BY city
+HAVING AVG(salary) > 45000;
+
