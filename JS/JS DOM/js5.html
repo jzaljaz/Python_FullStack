@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+<script>;
+  var cnt=0
+  function increment(){
+  cnt++;
+  console.log(cnt)
+  }
+    function decrement(){
+cnt--
+  console.log(cnt)
+  }
+    function reset(){
+    cnt=0
+  console.log(cnt)
+  }
+</script>
+</head>
+<body>
+<div style="text-align:center; border:1px solid black;width:350px; margin:auto; margin-top: 100px;" class="p-5 text-danger bg-dark">
+  <h1>Count App</h1>
+  <h3>Click Below To Count</h3>
+
+
+  <h2>0</h2>
+  <div class="d-flex justify-content-around">
+    <button class="btn btn-danger" onclick="increment()">+</button>
+    <button class="btn btn-success onclick="decrement()">-</button>
+  </div>
+  <button class="btn btn-warning mt-3" onclick="reset()>RESET</button>
+</div>
+</body>
+</html>

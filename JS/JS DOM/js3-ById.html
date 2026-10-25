@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<script>
+    function check(){
+        var f=document.getElementById('f').value;
+        var price=document.getElementById('r');
+        switch (f){
+            case 'banana':
+                price.value=100;
+                break;
+            case 'orange':
+                price.value=300;
+                break;
+            case 'apple':
+                price.value=400;
+                break;
+            case 'grapes':
+                price.value=600;
+                break;
+            default:
+                price.value="Invalid";
+                break;
+        }
+    }
+
+</script>
+<body>
+<h1>FRUIT SHOP</h1>
+<select id="f">
+    <option value="banana">Banana</option>
+        <option value="orange">Orange</option>
+        <option value="apple">Apple</option>
+        <option value="grapes">Grapes</option>
+    <br>
+</select>
+    <button onclick="check()">Check Price </button>
+<input type="number" id="r">
+</body>
+</html>

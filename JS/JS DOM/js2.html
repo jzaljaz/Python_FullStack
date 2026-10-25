@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+  <script>
+    function f(){
+      var e=document.getElementById("i");
+      f=1
+      for(let i=1;i<=e.value;i++){
+        f=f*i;
+      }
+      alert(f);
+    }
+  </script>
+
+</head>
+<body>
+<input type="number" id="i" name="value">
+
+<button onclick="f()">CLICK</button>
+</body>
+</html>
