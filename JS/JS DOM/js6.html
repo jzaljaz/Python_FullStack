@@ -1,10 +1,41 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <title>$Title$</title>
+    <meta charset="UTF-8">
+    <title>Title</title>
+  <script>
+    function f(){
+      //1.
+      // var d=document.getElementById('h');
+      // d.innerHTML="New Heading"
+
+      //2.
+     // var d=document.querySelector('#h');
+     //  d.innerHTML="New Heading"
+
+      //3.
+      // var d=document.getElementsByClassName('class1');
+      // d[0].innerHTML="New Heading"  //since there is seq of class labels here 2nd class1 label ullath maarum
+      // for (let i of d){
+      //   i.innerHTML="new heading";
+
+
+      //4.
+     var d=document.querySelectorAll('p');
+      for (let i of d){
+        i.innerHTML="new heading";
+      }
+    }
+  </script>
 </head>
 <body>
-$END$
+<h1 id="h"> Dom manipulation methods </h1>
+<h2 class="class1">Heading</h2>
+<p>Paragraph1</p>
+<p>Paragraph2</p>
+
+<h3 class="class1">Heading</h3>
+
+<button onclick="f()">Click</button>
 </body>
 </html>

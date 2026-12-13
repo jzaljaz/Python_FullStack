@@ -7,16 +7,18 @@
 <script>;
   var cnt=0
   function increment(){
-  cnt++;
+    cnt++;
+        document.getElementById('val').innerHTML=cnt;
+
   console.log(cnt)
   }
     function decrement(){
-cnt--
-  console.log(cnt)
+    cnt--;
+        document.getElementById('val').innerHTML=cnt;
   }
     function reset(){
-    cnt=0
-  console.log(cnt)
+    cnt=0;
+        document.getElementById('val').innerHTML=cnt;
   }
 </script>
 </head>
@@ -26,12 +28,12 @@ cnt--
   <h3>Click Below To Count</h3>
 
 
-  <h2>0</h2>
+  <h2 id="val">0</h2>
   <div class="d-flex justify-content-around">
-    <button class="btn btn-danger" onclick="increment()">+</button>
-    <button class="btn btn-success onclick="decrement()">-</button>
+    <button class="btn btn-danger" id="inc" onclick="increment()">+</button>
+    <button class="btn btn-success"  id="dec" onclick="decrement()">-</button>
   </div>
-  <button class="btn btn-warning mt-3" onclick="reset()>RESET</button>
+  <button class="btn btn-warning mt-3"  id="reset" onclick="reset()">RESET</button>
 </div>
 </body>
 </html>

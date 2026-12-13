@@ -16,9 +16,9 @@ Including another URLconf
 """
 from django.contrib import admin
 from django.urls import path, include
-
+from books import views
 urlpatterns = [
-    path('admin/', admin.site.urls),
-    path("",include("users.urls")),
-    path("books/"include("books.urls")),
+    path("home/",views.home,name="home"),
+    path("addbook/",views.addbook,name="addbook"),
+    path("viewbook/",views.viewbook,name="viewbook")
 ]

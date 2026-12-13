@@ -1,10 +1,33 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <title>$Title$</title>
+    <meta charset="UTF-8">
+    <title>Title</title>
+  <style>
+    .class1{
+      color:red;
+    }
+    .class2{
+      text-align: center;
+      font-size: 40px;
+    }
+  </style>
+  <script>
+    function f(){
+      document.getElementById('i').classList.add('class2')
+
+    }
+        function g(){
+      document.getElementById('i').classList.remove('class2')
+
+    }
+  </script>
 </head>
 <body>
-$END$
+
+<h1>Document Manipulation methods</h1>
+<h1 class="class1" id="i">My Heading</h1>
+<button onclick="f()">ADD</button>
+<button onclick="g()">REMOVE</button>
 </body>
 </html>

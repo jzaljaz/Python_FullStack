@@ -1,10 +1,32 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <title>$Title$</title>
+    <meta charset="UTF-8">
+    <title>Title</title>
 </head>
+<style>
+  .class1{
+    display: none;
+  }
+
+</style>
+<script>
+  function f(){
+    var e=document.getElementById("i").classList.remove('class1')
+  }
+    function g(){
+    var f=document.getElementById("i").classList.add('class1')
+  }
+
+
+</script>
 <body>
-$END$
+<button onclick="f()">Show Contetn</button>
+<div class="class1" id="i">
+  <h3 >Heading</h3>
+  <p>paragraph</p>
+  <p>paragraph</p>
+  <button onclick="g()">Close</button>
+</div>
 </body>
 </html>

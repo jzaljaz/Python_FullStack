@@ -14,11 +14,25 @@ Including another URLconf
     1. Import the include() function: from django.urls import include, path
     2. Add a URL to urlpatterns:  path('blog/', include('blog.urls'))
 """
+from django.conf.urls.static import static
+from django.conf import settings
 from django.contrib import admin
 from django.urls import path
-from pygments.lexer import include
+from app import views
 
 urlpatterns = [
-    path('admin/', admin.site.urls),
-    path('',include('app.urls'))
+    # path('',views.movielist,name='movielist'),
+    # path('/addmovie',views.addmovie,name='addmovie'),
+    #CLASS BASED
+    path('', views.MovieList.as_view(), name='movielist'),
+    path('addmovie/', views.AddMovie.as_view(), name='addmovie')
 ]
+
+
+if settings.DEBUG:
+    urlpatterns += static(settings.MEDIA_URL, document_root=settings.MEDIA_ROOT)
+
+
+
+
+

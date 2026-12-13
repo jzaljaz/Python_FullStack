@@ -1,10 +1,28 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <title>$Title$</title>
+    <meta charset="UTF-8">
+    <title>Title</title>
+  <script>
+    function f(){
+    var e=document.getElementById('h');
+    e.innerHTML="NEW HEADING";
+    var d=document.getElementById('i');
+    d.innerHTML="<img src='m.webp'>"
+
+    }
+  </script>
 </head>
 <body>
-$END$
+  <h1> DOM Manipulation Methods</h1>
+<h2 id="h">Heading</h2>
+
+<div id="i">
+  <button onclick="f()">Click</button>
+
+
+</div>
+
+
 </body>
 </html>

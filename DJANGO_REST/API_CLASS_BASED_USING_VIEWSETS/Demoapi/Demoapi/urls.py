@@ -17,8 +17,16 @@ Including another URLconf
 
 from django.contrib import admin
 from django.urls import path, include
+from rest_framework.routers import DefaultRouter,SimpleRouter
+router=DefaultRouter()   #router object
+from demoapp import views
+
+
+
+router.register('person',views.PersonView)
 
 urlpatterns = [
     path('admin/', admin.site.urls),
-    path('', include('demoapp.urls')),
+    path('',include(router.urls)),
+    # path('', include('demoapp.urls')),
 ]

@@ -16,7 +16,13 @@ Including another URLconf
 """
 from django.contrib import admin
 from django.urls import path
+from Books import views
 
 urlpatterns = [
-    path('admin/', admin.site.urls),
+    # path('booklist',views.Booklist.as_view()),
+    # path('bookdetail/<int:pk>', views.BookDetail.as_view()),
+
 ]
+
+#viewset cheyyumbo main url change aakum
+#router class vech aakm

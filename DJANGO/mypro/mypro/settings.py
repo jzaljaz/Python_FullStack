@@ -36,7 +36,7 @@ INSTALLED_APPS = [
     'django.contrib.contenttypes',
     'django.contrib.sessions',
     'django.contrib.messages',
-    'django.contrib.staticfiles','myapp'
+    'django.contrib.staticfiles','myapp','myapp1'
 ]
 
 MIDDLEWARE = [
@@ -53,9 +53,9 @@ ROOT_URLCONF = 'mypro.urls'
 
 TEMPLATES = [
     {
-'DIRS': [os.path. join(BASE_DIR, ' templates')],
+
         'BACKEND': 'django.template.backends.django.DjangoTemplates',
-        'DIRS': [],
+        'DIRS': [os.path. join(BASE_DIR, 'templates')],
         'APP_DIRS': True,
         'OPTIONS': {
             'context_processors': [
@@ -66,6 +66,8 @@ TEMPLATES = [
         },
     },
 ]
+
+STATICFILES_DIRS=[os.path.join(BASE_DIR, "../static")]
 
 WSGI_APPLICATION = 'mypro.wsgi.application'
 

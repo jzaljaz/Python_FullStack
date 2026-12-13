@@ -16,16 +16,11 @@ Including another URLconf
 """
 from django.contrib import admin
 from django.urls import path
-# from myapp1 import views
-# from myapp import views as view1
-#ethelum(1stview) oru view edkuu 2 import use aakumbo..bcs both modules name is same
-
+from myapp1 import views
 
 
 urlpatterns = [
-    path('admin/', admin.site.urls),
-    path('',views.first,name="first"),
-    path('second/',views.second,name="second"),
+    path('fourth/',views.fourth,name="fourth"),
     path('third/',views.third,name="third"),
 
 ]

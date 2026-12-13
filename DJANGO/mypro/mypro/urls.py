@@ -15,10 +15,16 @@ Including another URLconf
     2. Add a URL to urlpatterns:  path('blog/', include('blog.urls'))
 """
 from django.contrib import admin
-from django.urls import path
-from myapp import views
+from django.urls import path,include
+
+# from myapp1 import views
+# from myapp import views as view1
+#ethelum(1stview) oru view edkuu 2 import use aakumbo..bcs both modules name is same
+
+
+
 urlpatterns = [
     path('admin/', admin.site.urls),
-    path('',views.first,name="first"),
-    path('second/',views.second,name="second"),
+    path('',include("myapp.urls")),
+    path("myapp1/",include('myapp1.urls'))
 ]
