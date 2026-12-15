@@ -96,6 +96,9 @@ from django.shortcuts import get_object_or_404
 
 from rest_framework import generics
 
+from app.permissions import IsOwner
+
+
 # 2, GENERIC VIEW BASED
 
 #non primary key based
@@ -259,3 +262,21 @@ class ReadReview(APIView):
         r=Review.objects.filter(recipe__id=i) # recipe__ -> id or name (bcs its fk field)
         serializer=ReviewSerializer(r,many=True)
         return Response(serializer.data)
+
+#
+# class UpdateReview(APIView):
+#     permission_classes = [IsAuthenticated,]
+#     def put(self,request,i):
+#         r=get_object_or_404(Review,id=i)
+#         serializer=ReviewSerializer(r,data=request.data)
+#         if serializer.is_valid():
+#             serializer.save()
+#             return Response({"msg":"Created"},status=status.HTTP_201_CREATED)
+#         return Response(serializer.errors,status=status.HTTP_400_BAD_REQUEST)
+
+from app.permissions import IsOwner
+class UpdateReview(generics.UpdateAPIView):
+    queryset = Review.objects.all()
+    serializer_class = ReviewSerializer
+    permission_classes = [IsAuthenticated,IsOwner]
+# since using generics we have to use pk as lookup field

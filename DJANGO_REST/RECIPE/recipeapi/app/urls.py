@@ -27,4 +27,5 @@ urlpatterns = [
     path('logout',views.LogoutAPIView.as_view()),
     path('createreview', views.CreateReview.as_view()),
     path('readreview/<int:i>',views.ReadReview.as_view()),
+    path('updatereview/<int:pk>',views.UpdateReview.as_view()), #given pk bcs its generic
 ]
