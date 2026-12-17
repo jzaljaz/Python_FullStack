@@ -1,13 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<module version="4">
+<module type="PYTHON_MODULE" version="4">
   <component name="NewModuleRootManager">
     <content url="file://$MODULE_DIR$">
       <sourceFolder url="file://$MODULE_DIR$/DJANGO_REST/HW/libraryapi" isTestSource="false" />
       <sourceFolder url="file://$MODULE_DIR$/DJANGO/movie" isTestSource="false" />
       <sourceFolder url="file://$MODULE_DIR$/DJANGO_REST/RECIPE/recipeapi" isTestSource="false" />
       <sourceFolder url="file://$MODULE_DIR$/DJANGO_REST/HW2-Library/libraryapicustomuser" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/DJANGO_REST/API_CLASS_BASED/Demoapi" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/DJANGO_REST/API_CLASS_BASED_USING_MIXINS_GENERICS/Demoapi" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/DJANGO_REST/API_CLASS_BASED_USING_VIEWSETS/Demoapi" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/DJANGO_REST/API_FUNCTION_BASED/Demoapi" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/DJANGO_REST/LIBRARY_USING_JWT/libraryapijwt" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/DJANGO_REST/TODO-LIST/todolist" isTestSource="false" />
       <excludeFolder url="file://$MODULE_DIR$/.venv" />
       <excludeFolder url="file://$MODULE_DIR$/DJANGO_REST/HW2-Library/libraryapicustomuser/.venv" />
+      <excludeFolder url="file://$MODULE_DIR$/DJANGO_REST/LIBRARY_USING_JWT/libraryapijwt/.venv" />
     </content>
     <orderEntry type="jdk" jdkName="~/Desktop/Luminar/april/.venv" jdkType="Python SDK" />
     <orderEntry type="sourceFolder" forTests="false" />
