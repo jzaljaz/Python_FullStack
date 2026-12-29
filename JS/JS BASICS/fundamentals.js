@@ -51,14 +51,14 @@ let s="hello";
     console.log(c[3])
 
 //Objects
-//usimg literal
+//using literal
     //let a={property:value,property:value,...}
     let p={"name":"jazal","age":23,"place":"ekm","getage":function(){console.log("hello")}}
     console.log(p)
-    console.log(p['name'],p.name)
+    console.log(p['name'],p.name) // 2um same op tharum
     console.log(p['age'],p.age)
     console.log(p['place'],p.place)
-    p['getage']
+    p['getage'] //direct
     p.getage()
 
 
@@ -299,8 +299,11 @@ let p = {
 };
 
 for (let i in p) {
-    console.log(i);
-    console.log(p[i]);
+    console.log(i); //name,age,place
+    console.log(p[i]); //Arun,23,ekm
 }
 
 
+//LOOP CONTROL STATEMENTS
+ //break-- exit from the loop
+ //continue-- to skip an iteration

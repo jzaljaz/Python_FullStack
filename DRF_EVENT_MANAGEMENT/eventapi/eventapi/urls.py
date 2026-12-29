@@ -16,10 +16,15 @@ Including another URLconf
 """
 from django.contrib import admin
 from django.urls import path,include
-from accounts import views
+
+from accounts.views import *
+from events.views import *
+from bookings.views import *
 from rest_framework.routers import DefaultRouter
+
 router = DefaultRouter()
-router.register('user', views.RegisterAPI)
+router.register('user', RegisterAPI) #registering the view using router(viewset)
+router.register('event', EventView) #registering the view using router(viewset)
 
 
 from rest_framework.authtoken.views import obtain_auth_token
@@ -27,6 +32,7 @@ urlpatterns = [
     path('admin/', admin.site.urls),
     path('', include(router.urls)),
     path('login',obtain_auth_token),
-    path('logout', views.LogoutAPI.as_view()),
+    path('logout', LogoutAPI.as_view()),
+    path('booking', BookingAPI.as_view()),
 
 ]
