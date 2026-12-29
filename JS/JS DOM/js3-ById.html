@@ -8,6 +8,7 @@
     function check(){
         var f=document.getElementById('f').value;
         var price=document.getElementById('r');
+        console.log(f)
         switch (f){
             case 'banana':
                 price.value=100;
@@ -35,9 +36,10 @@
         <option value="orange">Orange</option>
         <option value="apple">Apple</option>
         <option value="grapes">Grapes</option>
-    <br>
 </select>
+
     <button onclick="check()">Check Price </button>
+
 <input type="number" id="r">
 </body>
 </html>

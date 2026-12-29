@@ -5,6 +5,21 @@
 // product(1,2,3)
 // sum(1,2)
 
+//name value of an object
+//a={'name':'jazal',age:22}
+// name=(a)=>a['name']
+//
+// //lenght of string
+//         length=(a)=>a.length()
+//  //square of a number
+//         (n)=>n**2
+//    //fisrt element of a list
+//         (l)=>l[0]
+
+
+
+
+
 
 
 function vow(s){
@@ -33,7 +48,6 @@ var p = [
 ];
 // 1. Print product names in uppercase
 p.map((i)=>i.name.toUpperCase())
-
 // 2. Print products with price greater than 10000
 p.filter((i)=>i.price>1000)
 
