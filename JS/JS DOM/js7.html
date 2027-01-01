@@ -12,6 +12,8 @@
       font-size: 40px;
     }
   </style>
+
+
   <script>
     function f(){
       document.getElementById('i').classList.add('class2')
@@ -19,6 +21,11 @@
     }
         function g(){
       document.getElementById('i').classList.remove('class2')
+
+    }
+
+        function h(){
+      document.getElementById('i').classList.toggle('class2')
 
     }
   </script>
@@ -29,5 +36,7 @@
 <h1 class="class1" id="i">My Heading</h1>
 <button onclick="f()">ADD</button>
 <button onclick="g()">REMOVE</button>
+<button onclick="h()">TOGGLE</button>
+
 </body>
 </html>
