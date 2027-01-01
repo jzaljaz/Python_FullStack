@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<script>
+    function addtask(){
+//to add any element
+        const h=document.createElement('h1')
+        h.textContent='Heading';
+        //document.body.appendChild(h) if bodylk append aavnongi
+        document.getElementById('division').appendChild(h) //div lek append aavan
+//to add link element
+        const l=document.createElement('a')
+        l.textContent="LINK"
+        l.href="http://google.com"
+        document.getElementById('division').appendChild(l)
+
+//now to add added task as list
+        let val=document.getElementById('input').value
+        const li=document.createElement('li')
+        li.textContent=val
+        document.getElementById('task').appendChild(li)
+
+#IMPORTANT
+    }
+
+
+
+
+</script>
+<div id="division">
+<input id="input">
+<button onclick="addtask()">ADD TASK</button>
+    <ul id="task">
+
+    </ul>
+</div>
+</body>
+</html>

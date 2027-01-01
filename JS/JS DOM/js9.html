@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+
+</head>
+<body>
+    <script>
+        function f(){
+            alert("hello")
+            const d=document.createElement('div');
+            const h=document.createElement('h1');
+            const p=document.createElement('p');
+            const i=document.createElement('img');
+            h.textContent="Heading";
+            h.style.color="blue";
+            h.style.textAlign="center";
+            d.style.backgroundColor='red';
+            d.style.borderStyle="solid";
+            d.style.borderWidth="3px";
+            d.style.width="500px";
+            d.style.borderColor="yellow";
+            p.textContent="PARAGRAPH";
+            p.style.color="voilet"
+
+            i.src="m.webp";
+            i.style.width="400px";
+
+            d.appendChild(h);
+            d.appendChild(p);
+            d.appendChild(i);
+            document.body.appendChild(d);
+        }
+    </script>
+
+
+<h1>JS DOM MANIPULATION METHODS</h1>
+<button onclick="f()">ADD</button>
+</body>
+</html>
